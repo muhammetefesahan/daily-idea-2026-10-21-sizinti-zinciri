@@ -10,7 +10,7 @@ Aklıma bu geldi: Bir sitede şifre sızıntısı olduğunu duyunca ben sadece o
 
 ## Ben nasıl kullanıyorum?
 
-1. Ben bu klasörde `python3 -m http.server 8000` çalıştırıyorum. Sonra `http://localhost:8000` açıyorum.
+1. Ben `index.html` dosyasına çift tıklıyorum; sayfa tarayıcıda açılıyor, sunucu gerekmiyor.
 2. Ben her hesabım için adını, şifre grubunu (harf), kurtarma e-postasını, önemini ve iki adımlı doğrulamanın açık olup olmadığını yazıp "+ Hesap ekle" diyorum.
 3. Ben sızıntı haberini duyduğum hesabın yanındaki **Sızdı** düğmesine basıyorum.
 4. Ben sağda dört sayıyı görüyorum: sızdı, ele geçebilir, risk altında, güvende. Altında `pixiv → Gmail → Instagram` gibi zincirler çıkıyor.
@@ -21,6 +21,7 @@ Ben "Örnek koy" ile hemen deneyebiliyorum. Örnekte **pixiv** sızıyor. pixiv 
 
 ## Ben içeride ne yaptım?
 
+- **Tek dosya:** `index.html` her şeyin içine gömülü olduğu tek bir dosya, çift tıklayınca açılsın diye (tarayıcılar dosyadan açılan sayfada ayrı JavaScript modül dosyasını yüklemiyor). Sayfanın iskeleti `sayfa.html`'de, stiller `style.css`'te, kod `core.mjs` ve `app.mjs`'te; `node yap.mjs` bunları birleştirip `index.html`'i üretiyor. Kaynaklardan birini değiştirirsem `node yap.mjs`'i yeniden çalıştırıyorum.
 Ben her hesap için dört şeye baktım: şifre grubu, kurtarma e-postası, iki adımlı doğrulama ve önem. Kurallarım şunlar:
 
 - Sızan hesabın şifre grubundaki başka bir hesapta iki adımlı doğrulama yoksa o hesap **ele geçebilir**. Varsa **risk altında**.
